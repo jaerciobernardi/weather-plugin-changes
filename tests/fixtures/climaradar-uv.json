@@ -1,0 +1,355 @@
+{
+  "days": [
+    {
+      "date": "2026-12-23T00:00:00-03:00",
+      "sunshine_duration": {
+        "hours": 4
+      },
+      "uv_index": {
+        "value": 7,
+        "description": "high",
+        "color": "#FF7721",
+        "text_color": "#FFFFFF"
+      },
+      "max_air_temperature": {
+        "celsius": 32,
+        "fahrenheit": 90
+      },
+      "hours": [
+        {
+          "date": "2026-12-23T08:00:00-03:00",
+          "uv_index": {
+            "value": 0,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-23T09:00:00-03:00",
+          "uv_index": {
+            "value": 0,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-23T10:00:00-03:00",
+          "uv_index": {
+            "value": 0,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-23T11:00:00-03:00",
+          "uv_index": {
+            "value": 2,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-23T12:00:00-03:00",
+          "uv_index": {
+            "value": 7,
+            "description": "high",
+            "color": "#FF7721",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-23T13:00:00-03:00",
+          "uv_index": {
+            "value": 6,
+            "description": "high",
+            "color": "#FF7721",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-23T14:00:00-03:00",
+          "uv_index": {
+            "value": 1,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-23T15:00:00-03:00",
+          "uv_index": {
+            "value": 1,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-23T16:00:00-03:00",
+          "uv_index": {
+            "value": 3,
+            "description": "moderate",
+            "color": "#FFBB00",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-23T17:00:00-03:00",
+          "uv_index": {
+            "value": 2,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-23T18:00:00-03:00",
+          "uv_index": {
+            "value": 1,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24T00:00:00-03:00",
+      "sunshine_duration": {
+        "hours": 9
+      },
+      "uv_index": {
+        "value": 13,
+        "description": "extreme",
+        "color": "#D227FF",
+        "text_color": "#FFFFFF"
+      },
+      "max_air_temperature": {
+        "celsius": 33,
+        "fahrenheit": 92
+      },
+      "hours": [
+        {
+          "date": "2026-12-24T08:00:00-03:00",
+          "uv_index": {
+            "value": 0,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-24T09:00:00-03:00",
+          "uv_index": {
+            "value": 1,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-24T10:00:00-03:00",
+          "uv_index": {
+            "value": 8,
+            "description": "very_high",
+            "color": "#FF0000",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-24T11:00:00-03:00",
+          "uv_index": {
+            "value": 11,
+            "description": "extreme",
+            "color": "#D227FF",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-24T12:00:00-03:00",
+          "uv_index": {
+            "value": 12,
+            "description": "extreme",
+            "color": "#D227FF",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-24T13:00:00-03:00",
+          "uv_index": {
+            "value": 13,
+            "description": "extreme",
+            "color": "#D227FF",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-24T14:00:00-03:00",
+          "uv_index": {
+            "value": 13,
+            "description": "extreme",
+            "color": "#D227FF",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-24T15:00:00-03:00",
+          "uv_index": {
+            "value": 10,
+            "description": "very_high",
+            "color": "#FF0000",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-24T16:00:00-03:00",
+          "uv_index": {
+            "value": 6,
+            "description": "high",
+            "color": "#FF7721",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-24T17:00:00-03:00",
+          "uv_index": {
+            "value": 3,
+            "description": "moderate",
+            "color": "#FFBB00",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-24T18:00:00-03:00",
+          "uv_index": {
+            "value": 1,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25T00:00:00-03:00",
+      "sunshine_duration": {
+        "hours": 6
+      },
+      "uv_index": {
+        "value": 10,
+        "description": "very_high",
+        "color": "#FF0000",
+        "text_color": "#FFFFFF"
+      },
+      "max_air_temperature": {
+        "celsius": 34,
+        "fahrenheit": 93
+      },
+      "hours": [
+        {
+          "date": "2026-12-25T08:00:00-03:00",
+          "uv_index": {
+            "value": 0,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-25T09:00:00-03:00",
+          "uv_index": {
+            "value": 0,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-25T10:00:00-03:00",
+          "uv_index": {
+            "value": 1,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-25T11:00:00-03:00",
+          "uv_index": {
+            "value": 2,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-25T12:00:00-03:00",
+          "uv_index": {
+            "value": 2,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-25T13:00:00-03:00",
+          "uv_index": {
+            "value": 7,
+            "description": "high",
+            "color": "#FF7721",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-25T14:00:00-03:00",
+          "uv_index": {
+            "value": 10,
+            "description": "very_high",
+            "color": "#FF0000",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-25T15:00:00-03:00",
+          "uv_index": {
+            "value": 8,
+            "description": "very_high",
+            "color": "#FF0000",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-25T16:00:00-03:00",
+          "uv_index": {
+            "value": 6,
+            "description": "high",
+            "color": "#FF7721",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-25T17:00:00-03:00",
+          "uv_index": {
+            "value": 3,
+            "description": "moderate",
+            "color": "#FFBB00",
+            "text_color": "#FFFFFF"
+          }
+        },
+        {
+          "date": "2026-12-25T18:00:00-03:00",
+          "uv_index": {
+            "value": 1,
+            "description": "low",
+            "color": "#1FA300",
+            "text_color": "#FFFFFF"
+          }
+        }
+      ]
+    }
+  ]
+}
